@@ -8,7 +8,7 @@ At Main Screen-Mods-Config, you can find "All English Mode". Select it, then res
 ## Additional
 **Something about this English version**:
 > I translate it by myself, but, because of my poor English, there may have a lot of problems. 
-> I tried my best to do it, if you find any problem, tell me please.I'll be deeply grateful. 
+> I tried my best to do it, if you find any problem, tell me please. I'll be deeply grateful. 
 > After all, I hope you can have fun with this mod.
 
 **Translation for card library**:
