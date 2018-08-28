@@ -1,7 +1,7 @@
 Welcome to the TouhouMod wiki!
 
 # How to change language to English
-At Main Screen-Mods-Config, you can find "All English Mode". Select it,then restart the game to take effect.
+At Main Screen-Mods-Config, you can find "All English Mode". Select it, then restart the game to take effect.
 
 ![](https://s1.ax1x.com/2018/08/27/PLUgHJ.png) From there(my game's language is chinese)
 
