@@ -17,7 +17,7 @@ At Main Screen-Mods-Config, you can find "All English Mode". Select it, then res
 1. 古明地 觉: It's this mod's character's name, in English is: Komeiji Satori.
 2. Sp符卡: It's normal Spell Card.
 3. Item符卡: It's Item Spell Card.
-4. 彩蛋:It's Easter egg.
+4. 彩蛋: It's Easter egg.
 
 ![](https://s1.ax1x.com/2018/08/27/PLajZ4.png) There.
 
