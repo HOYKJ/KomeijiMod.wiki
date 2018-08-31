@@ -13,4 +13,13 @@ On the other, my English is not good enough to do them all...
   
 **So, if anyone would like to offer help, I'll be deeply grateful.**  
   
-You can find the contact information from the bottom of Home page: [Home](https://github.com/HOYKJ/TouhouMod/wiki)
+You can find the contact information from the bottom of Home page: [Home](https://github.com/HOYKJ/TouhouMod/wiki)  
+  
+## Illustration for some word
+> One solution of too-long describes is using abbreviation. I'll give the illustration of some abbreviations there.  
+1. Rec: Recollection.
+2. _Need to be supplemented._  
+  
+### About the translation of cards' name  
+First of all, you need to know that this mod is made according to TouHou project.  
+The translation of cards' name consult the English wiki of TouHou project.(And there is the link: [Touhou_Wiki](https://en.touhouwiki.net/wiki/Touhou_Wiki))
