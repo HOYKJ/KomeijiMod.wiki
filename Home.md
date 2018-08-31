@@ -33,4 +33,5 @@ This mod may have problems if run with other mod.
 
 ### Something more about this mod
 1. [About the translation](https://github.com/HOYKJ/TouhouMod/wiki/About-the-translation)
+2. [About the events](https://github.com/HOYKJ/TouhouMod/wiki/About-the-events)
 99. Mail me: 1500959719@qq.com or 13758224244@163.com
