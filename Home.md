@@ -1,5 +1,5 @@
 Welcome to the KoumeijiMod wiki!  
-Where can you download this mod: [Download](https://github.com/HOYKJ/TouhouMod/wiki/Download)
+Check the supported version before use this mod: [Supported version](https://github.com/HOYKJ/KomeijiMod/wiki/Supported-version)
 
 # How to change language to English
 At Main Screen-Mods-Config, you can find "All English Mode". Select it, then restart the game to take effect.
