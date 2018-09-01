@@ -1,5 +1,6 @@
 # Check the version when you use this mod  
 The English version won't update frequently. That's because it will take me plenty of time if I do this, I hope you can understand.  
+And there is the spare download link: [Download](https://pan.baidu.com/s/1u6mZNGDMjAQDLgp9eZl-1Q#list/path=%2F)
   
 Now this 8.31.1 English version support:  
 *  Slay the Spire: After 8.23, Before 8.30.
