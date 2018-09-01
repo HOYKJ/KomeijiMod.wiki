@@ -1,5 +1,5 @@
 # About the events.  
-It's not limit to Komeiji, that means you can encounter this mod's events even play other characters if you used this mod.  
+It's not limit to Komeiji, that means you can encounter this mod's events even play other characters if you run with this mod.  
   
 They are not entirely same to those events in Slay the Spire.  
 1. Some events have connection to other events at somewhere not obvious.  
