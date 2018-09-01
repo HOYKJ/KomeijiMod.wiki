@@ -1,4 +1,4 @@
-Welcome to the TouhouMod wiki!  
+Welcome to the KoumeijiMod wiki!  
 Where can you download this mod: [Download](https://github.com/HOYKJ/TouhouMod/wiki/Download)
 
 # How to change language to English
