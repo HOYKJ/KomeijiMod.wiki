@@ -13,7 +13,7 @@ I tried my best to do it, if you find any problem, tell me please. I'll be deepl
 After all, I hope you can have fun with this mod.  
 
 **Translation for card library:**  
-For some reason, I didn't translate the slot(?) at card library's left.  
+For some reason, I didn't translate the tabs at card library's left.  
 I'll give the translation at there.  
 1. 古明地 觉: It's this mod's character's name, in English is: Komeiji Satori.
 2. Sp符卡: It's normal Spell Card.
