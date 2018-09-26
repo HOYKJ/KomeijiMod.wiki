@@ -2,15 +2,20 @@
 The English version won't update frequently. That's because it will take me plenty of time if I do this, I hope you can understand.  
 And there is the spare download link: [Download](https://pan.baidu.com/s/1u6mZNGDMjAQDLgp9eZl-1Q#list/path=%2F)
   
-Now this 8.31.1 English version support:  
-*  Slay the Spire: After 8.23, Before 8.30.
+9.26.1 English version support:  
+*  Slay the Spire: After 9.20. 
 *  BaseMod: After 3.0.2.
-*  ModTheSpire: After 3.0.0.
-
-And 9.1.1 English version support:  
+*  ModTheSpire: After 3.0.0. 
+  
+9.1.1 English version support:  
 *  Slay the Spire: After 8.30. 
 *  BaseMod: After 3.0.2.
-*  ModTheSpire: After 3.0.0.  
+*  ModTheSpire: After 3.0.0. 
+  
+8.31.1 English version support:  
+*  Slay the Spire: After 8.23, Before 8.30.
+*  BaseMod: After 3.0.2.
+*  ModTheSpire: After 3.0.0. 
   
 ## How to see the version?  
 You could see the version of ModTheSpire, BaseMod, and other mods.  
