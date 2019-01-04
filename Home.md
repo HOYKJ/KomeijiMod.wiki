@@ -1,11 +1,6 @@
 Welcome to the KoumeijiMod wiki!  
 Check the supported version before use this mod: [Supported version](https://github.com/HOYKJ/KomeijiMod/wiki/Supported-version)
 
-# How to change language to English
-At Main Screen-Mods-Config, you can find "All English Mode". Select it, then restart the game to take effect.
-
-![](https://s1.ax1x.com/2018/08/27/PLUgHJ.png) From there(my game's language is chinese)
-
 ## Additional
 **Something about this English version:**  
 I translate it by myself, but, because of my poor English, there may have a lot of problems.  
