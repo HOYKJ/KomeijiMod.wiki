@@ -16,6 +16,11 @@
 * Calm: Heal 1 hp at the end of turn.  
 * Diamond Dust: At end of turn, ALL asleep enemies will die.  
 * Dust Storm: Every turn's first normal damage * 1.35.  
-* Blazing Sun: ALL enemies lose hp at the end of turn, this number will rise every turn.  
+* Blazing Sun: ALL enemies lose hp at the end of turn, this number will raise every turn.  
 * Rainy Season: Gain 3 Block when you lose hp.  
 * Aurora Borealis: A random effect of 19 weather above.  
+
+### Effect of Abnormities:  
+* Blue: When owner deal damage, deal half damage to itself.
+* Green: The damage its owner received raise random 0 ~ 6.
+* Red: Received damage * 1.25.
