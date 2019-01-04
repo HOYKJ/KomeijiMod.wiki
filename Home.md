@@ -1,6 +1,9 @@
 Welcome to the KoumeijiMod wiki!  
 Check the supported version before use this mod: [Supported version](https://github.com/HOYKJ/KomeijiMod/wiki/Supported-version)
 
+If you have any problem, please check Q&A: https://github.com/HOYKJ/KomeijiMod/wiki/F&Q-for-common-problem.  
+If you didn't find your problem there, tell me please.
+
 ## Additional
 **Something about this English version:**  
 I translate it by myself, but, because of my poor English, there may have a lot of problems.  
