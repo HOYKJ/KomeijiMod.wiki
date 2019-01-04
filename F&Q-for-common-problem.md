@@ -11,5 +11,5 @@ Q.What effect do these Abnormities have?
 A.Same as above.
 
 Q.How could I challenge these Bosses of this mod?
-A.You can do it if you complete some special conditions, and there's a video as example: https://www.bilibili.com/video/av31858546/.(It's in Chinese)
+A.You can do it if you complete some special conditions, and there's a video as example: https://www.bilibili.com/video/av31858546/. (It's in Chinese)
 Conditions of diffirent Bosses are diffirent. Please try it by yourself. If you can't manage it, you can ask me(lol).
