@@ -24,3 +24,20 @@
 * Blue: When owner deal damage, deal half damage to itself.
 * Green: The damage its owner received raise random 0 ~ 6.
 * Red: Received damage * 1.25.
+
+### List of Element-Mix:  
+Metal & Wood: Gain block, draw card.
+Metal & Water: Apply Poison, Weak and Vulnerable to ALL enemies.
+Fire & Metal: Deal damage, apply Vulnerable.
+Earth & Metal: Your Block won't clear at the start of turn.
+Water & Wood: Reduce Strength to ALL enemies.
+Wood & Fire: ALL of your Element card cost 0, and get "Exhaust".
+Fire & Water: Deal damage and apply weak to ALL enemies.
+Earth & Water: Deal random damage for several times.
+Fire & Earth: When you play an Attack, gain Block.
+
+Sun & Wood: Gain 1 energy at the start of each turn.
+Sun & Water: Deal 3 Static damage to a random enemy for each Element orb Gained this combat.
+Luna & Metal: In this turn, whenever you are attacked, deal same damage to the attacker.
+Luna & Wood: At the start of turn. Add a Element card with Exhaust and Ethereal add to your hand, it cost 0.
+Sun & Luna: Evoke ALL Element orb, deal damage equal to the number of Evoked Element orb to ALL enemies for 10 times.
